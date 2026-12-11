@@ -1,0 +1,25 @@
+# Foundry configuration for foundry-setup
+# Docs: https://book.getfoundry.sh/reference/config/overview
+
+[profile.default]
+src = "src"          # Solidity contracts you write
+test = "test"        # Forge tests (*.t.sol)
+script = "script"    # Deployment / interaction scripts (*.s.sol)
+out = "out"         # Compiled artifacts (generated, git-ignored)
+libs = ["lib"]       # Dependencies such as forge-std
+solc = "0.8.24"     # Pin the compiler version for reproducible builds
+evm_version = "paris"
+optimizer = true
+optimizer_runs = 200
+verbosity = 2
+fuzz = { runs = 256 }
+rpc_endpoints = { local = "http://127.0.0.1:8545" }
+
+[fmt]
+line_length = 120
+tab_width = 4
+bracket_spacing = false
+int_types = "long"
+multiline_func_header = "attributes_first"
+quote_style = "double"
+number_underscore = "thousands"

@@ -1,0 +1,13 @@
+# Foundry build output and cache
+out/
+cache/
+broadcast/
+# Secrets: never commit real keys
+.env
+*.env
+!.env.example
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
